@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Identidad Musical | Mi Ranking</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <div class="logo">King<span>Of</span>Pop</div>
+        <nav>
+            <a href="index.html">Inicio y Géneros</a>
+            <a href="artista.html">Artista Favorito</a>
+            <a href="ranking.html" class="active">Mi Ranking</a>
+        </nav>
+        <button id="btn-cambiar-fondo" class="theme-btn" title="Cambiar color de fondo"> Cambiar Fondo</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Mi Top 5 de Canciones de Michael Jackson</h1>
+            <p>
+                Mi selección personal con las 5 mejores canciones del Rey del Pop, junto con sus videoclips
+                oficiales embebidos para disfrutar de su música y coreografías directamente en esta página.
+            </p>
+        </section>
+
+        <section class="ranking-container">
+            <h2 class="section-title">Ranking Oficial</h2>
+            <ol class="song-ranking">
+                <li>
+                    <div class="song-details">
+                        <strong>Billie Jean — Michael Jackson</strong>
+                        <span>Álbum: Thriller (1982) • Género: Post-Disco / Funk Pop</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="song-details">
+                        <strong>Smooth Criminal — Michael Jackson</strong>
+                        <span>Álbum: Bad (1987) • Género: Dance-Pop / Funk</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="song-details">
+                        <strong>Beat It — Michael Jackson</strong>
+                        <span>Álbum: Thriller (1982) • Género: Pop Rock / Hard Rock</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="song-details">
+                        <strong>Thriller — Michael Jackson</strong>
+                        <span>Álbum: Thriller (1982) • Género: Pop / Funk</span>
+                    </div>
+                </li>
+                <li>
+                    <div class="song-details">
+                        <strong>Man in the Mirror — Michael Jackson</strong>
+                        <span>Álbum: Bad (1987) • Género: Pop / Gospel Soul</span>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section>
+            <h2 class="section-title">Videoclips Destacados (Multimedia)</h2>
+            <div class="video-grid">
+                <article class="video-card">
+                    <h4>1. Michael Jackson - Billie Jean</h4>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/Zi_XLOBDo_Y"
+                                title="Michael Jackson - Billie Jean (Official Video)"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen></iframe>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <h4>2. Michael Jackson - Smooth Criminal</h4>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                                title="Michael Jackson - Smooth Criminal (Official Video)"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen></iframe>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <h4>3. Michael Jackson - Beat It</h4>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/oRdxUFDoQe0"
+                                title="Michael Jackson - Beat It (Official 4K Video)"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen></iframe>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Taller de Desarrollo Web: Mi Identidad Musical (HTML5 &amp; CSS3) • Grado 10° • Jacobo Martínez</p>
+    </footer>
+
+     <script>
+        // Reto JavaScript: Cambio dinámico de color de fondo usando addEventListener y document.body.style.backgroundColor
+        const btnTema = document.getElementById('btn-cambiar-fondo');
+        const coloresFondo = ['#0a0a0c', '#2b0909', '#1d508f', '#f4f4f5'];
+        const coloresTexto = ['#f8fafc', '#f8fafc', '#f8fafc', '#09090b'];
+        const nombresTema = ['Negro Mandinga', 'Rojo America', 'Azul Juniors', 'Blanco Lechoso'];
+        let indiceActual = 0;
+
+        btnTema.addEventListener('click', function () {
+            indiceActual = (indiceActual + 1) % coloresFondo.length;
+            document.body.style.backgroundColor = coloresFondo[indiceActual];
+            document.body.style.color = coloresTexto[indiceActual];
+            btnTema.textContent = '✨ Fondo: ' + nombresTema[indiceActual];
+        });
+    </script>
+</body>
+</html>

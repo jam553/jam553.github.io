@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Identidad Musical | Inicio y Géneros</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <div class="logo">King<span>Of</span>Pop</div>
+        <nav>
+            <a href="index.html" class="active">Inicio y Géneros</a>
+            <a href="artista.html">Artista Favorito</a>
+            <a href="ranking.html">Mi Ranking</a>
+        </nav>
+        <button id="btn-cambiar-fondo" class="theme-btn" title="Cambiar color de fondo"> Cambiar Fondo</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Mi Identidad Musical</h1>
+            <p>
+                Para mí, la música es energía pura, ritmo y expresión artística. Desde los bajos marcados del funk
+                hasta las melodías inolvidables del pop clásico y el R&amp;B, cada canción transforma mi estado de ánimo,
+                me llena de motivación y convierte cualquier momento del día en un escenario lleno de ritmo.
+            </p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Estética Visual y Ambiente</h2>
+            <div class="hero" style="border-left-color: #dc2626;">
+                <p>
+                    El diseño de este sitio está inspirado en la estética icónica del escenario de <strong>Michael Jackson</strong>:
+                    un fondo <strong>negro profundo (#0a0a0c)</strong> que evoca las luces apagadas antes de un gran concierto,
+                    combinado con <strong>dorado brillante (#fbbf24)</strong> como símbolo de leyenda musical y <strong>rojo intenso (#dc2626)</strong>
+                    en homenaje a la era <em>Thriller</em> y <em>Beat It</em>.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Géneros que Definen mi Estilo</h2>
+            <div class="grid-cards">
+                <article class="">
+                    <span class="tag">Emoción: Euforia y Energía</span>
+                    <h3>Pop Clásico &amp; Dance-Pop</h3>
+                    <p>
+                        <strong>Características:</strong> Estribillos pegajosos, producción impecable, sintetizadores
+                        brillantes y ritmos diseñados para el movimiento y el baile.
+                    </p>
+                    <p>
+                        <strong>¿Por qué conecto?</strong> Me transmite una energía inmediata; es imposible escucharlo
+                        sin sentir ganas de moverse, entrenar con fuerza o subir el ánimo al máximo.
+                    </p>
+                </article>
+
+                <article class="">
+                    <span class="tag">Emoción: Estilo y Confianza</span>
+                    <h3>Funk &amp; Groove</h3>
+                    <p>
+                        <strong>Características:</strong> Líneas de bajo potentes y sincopadas, guitarras rítmicas
+                        cortantes, baterías precisas y un compás magnético.
+                    </p>
+                    <p>
+                        <strong>¿Por qué conecto?</strong> El groove del funk me aporta seguridad, dinamismo y una
+                        sensación de fluidez única cada vez que me pongo los audífonos.
+                    </p>
+                </article>
+
+                <article class="">
+                    <span class="tag">Emoción: Emoción e Inspiración</span>
+                    <h3>R&amp;B &amp; Soul</h3>
+                    <p>
+                        <strong>Características:</strong> Interpretaciones vocales llenas de sentimiento, armonías
+                        sofisticadas, arreglos de cuerdas y letras profundas.
+                    </p>
+                    <p>
+                        <strong>¿Por qué conecto?</strong> Me conecta con el lado más humano y emotivo de la música,
+                        ideal para momentos de reflexión y apreciación artística.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="hero">
+            <h3>Reto Opcional JavaScript — Evidencia de Investigación</h3>
+            <p>
+                <strong>Fuente consultada:</strong> Documentación oficial de MDN Web Docs sobre manipulación del DOM
+                (<em>EventTarget.addEventListener</em> y <em>HTMLElement.style.backgroundColor</em>) y guías de eventos en JavaScript.
+            </p>
+            <p>
+                <strong>¿Cómo funciona?</strong> Seleccioné el botón superior usando <code>document.getElementById('btn-cambiar-fondo')</code>
+                y registré un evento <code>click</code> con <code>addEventListener</code>. Al presionarlo, el código recorre una lista
+                de paletas temáticas (Negro Escenario, Rojo Thriller, Azul Moonwalk y Modo Claro) y actualiza dinámicamente
+                <code>document.body.style.backgroundColor</code> y el color de fuente para conservar siempre una lectura clara.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Taller de Desarrollo Web: Mi Identidad Musical (HTML5 &amp; CSS3) • Grado 10°2 • Jacobo Martínez</p>
+    </footer>
+
+    <script>
+        // Reto JavaScript: Cambio dinámico de color de fondo usando addEventListener y document.body.style.backgroundColor
+        const btnTema = document.getElementById('btn-cambiar-fondo');
+        const coloresFondo = ['#0a0a0c', '#2b0909', '#1d508f', '#f4f4f5'];
+        const coloresTexto = ['#f8fafc', '#f8fafc', '#f8fafc', '#09090b'];
+        const nombresTema = ['Negro Mandinga', 'Rojo America', 'Azul Juniors', 'Blanco Lechoso'];
+        let indiceActual = 0;
+
+        btnTema.addEventListener('click', function () {
+            indiceActual = (indiceActual + 1) % coloresFondo.length;
+            document.body.style.backgroundColor = coloresFondo[indiceActual];
+            document.body.style.color = coloresTexto[indiceActual];
+            btnTema.textContent = '✨ Fondo: ' + nombresTema[indiceActual];
+        });
+    </script>
+</body>
+</html>

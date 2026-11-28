@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Identidad Musical | Artista Favorito</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <div class="logo">King<span>Of</span>Pop</div>
+        <nav>
+            <a href="index.html">Inicio y Géneros</a>
+            <a href="artista.html" class="active">Artista Favorito</a>
+            <a href="ranking.html">Mi Ranking</a>
+        </nav>
+        <button id="btn-cambiar-fondo" class="theme-btn" title="Cambiar color de fondo"> Cambiar Fondo</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Artista Favorito: Michael Jackson</h1>
+            <p>
+                Conocido mundialmente como el <strong>Rey del Pop</strong>, Michael Jackson revolucionó la industria musical,
+                el baile y la producción de videoclips, dejando un legado artístico eterno que sigue inspirando a todas las generaciones.
+            </p>
+        </section>
+
+        <section class="hero">
+            <figure class="artist-img-box">
+                <img src="img/michael_jackson_tribute.svg" alt="Ilustración tributo a Michael Jackson con sombrero fedora">
+                <figcaption>Tributo gráfico al Rey del Pop </figcaption>
+            </figure>
+
+            <div class="artist-info">
+                <h3>Historia Breve</h3>
+                <p>
+                    Nacido el 29 de agosto de 1958 en Gary, Indiana (Estados Unidos), Michael Joseph Jackson inició su carrera
+                    siendo apenas un niño como vocalista principal de <strong>The Jackson 5</strong>, sorprendiendo al mundo
+                    con su potencia vocal y carisma escénico.
+                </p>
+                <p>
+                    En 1979 inició su etapa solista adulta con <em>Off the Wall</em> y en 1982 rompió todos los récords de la
+                    historia con <strong>Thriller</strong>, transformando los videos musicales en verdaderos cortometrajes
+                    cinematográficos y popularizando pasos legendarios como el <em>Moonwalk</em>.
+                </p>
+
+                <h4 style="color: #fb3224; margin-top: 1rem; margin-bottom: 0.5rem;">Datos Curiosos</h4>
+                <ul class="facts-list">
+                    <li><strong>El álbum más vendido de la historia:</strong> <em>Thriller</em> (1982) supera los 70 millones de copias vendidas en todo el mundo y ganó 8 premios Grammy en una sola noche.</li>
+                    <li><strong>Inventor patentado:</strong> Patentó en Estados Unidos unos zapatos especiales con un mecanismo en el tacón que le permitían inclinarse a 45 grados desafíando la gravedad en <em>Smooth Criminal</em>.</li>
+                    <li><strong>Símbolos inconfundibles:</strong> Su guante blanco con cristales, los calcetines blancos con mocasines negros y el sombrero fedora se convirtieron en íconos universales de la cultura pop.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Álbumes Destacados</h2>
+            <div class="grid-cards">
+                <article class="hero">
+                    <span class="tag">1982 • Pop / Funk / Rock</span>
+                    <h3>Thriller</h3>
+                    <p>
+                        Obra maestra producida junto a Quincy Jones. Contiene himnos eternos como
+                        <em>Billie Jean</em>, <em>Beat It</em> y <em>Thriller</em>.
+                    </p>
+                </article>
+
+                <article class="hero">
+                    <span class="tag">1987 • Pop / R&amp;B</span>
+                    <h3>Bad</h3>
+                    <p>
+                        Consolidó su dominio global con cinco sencillos número uno consecutivos, incluyendo
+                        <em>Smooth Criminal</em>, <em>Man in the Mirror</em> y <em>The Way You Make Me Feel</em>.
+                    </p>
+                </article>
+
+                <article class="hero">
+                    <span class="tag">1991 • New Jack Swing / Pop</span>
+                    <h3>Dangerous</h3>
+                    <p>
+                        Un sonido más moderno y vanguardista que dio origen a clásicos inolvidables como
+                        <em>Black or White</em>, <em>Remember the Time</em> y <em>Heal the World</em>.
+                    </p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Taller de Desarrollo Web: Mi Identidad Musical (HTML5 &amp; CSS3) • Grado 10° • Jacobo Martínez</p>
+    </footer>
+
+    <script>
+        // Reto JavaScript: Cambio dinámico de color de fondo usando addEventListener y document.body.style.backgroundColor
+        const btnTema = document.getElementById('btn-cambiar-fondo');
+        const coloresFondo = ['#0a0a0c', '#2b0909', '#1d508f', '#f4f4f5'];
+        const coloresTexto = ['#f8fafc', '#f8fafc', '#f8fafc', '#09090b'];
+        const nombresTema = ['Negro Mandinga', 'Rojo America', 'Azul Juniors', 'Blanco Lechoso'];
+        let indiceActual = 0;
+
+        btnTema.addEventListener('click', function () {
+            indiceActual = (indiceActual + 1) % coloresFondo.length;
+            document.body.style.backgroundColor = coloresFondo[indiceActual];
+            document.body.style.color = coloresTexto[indiceActual];
+            btnTema.textContent = '✨ Fondo: ' + nombresTema[indiceActual];
+        });
+    </script>
+</body>
+</html>
